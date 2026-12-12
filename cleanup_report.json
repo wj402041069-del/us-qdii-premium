@@ -1,0 +1,62 @@
+{
+  "limit_mb": 500,
+  "limit_bytes": 524288000,
+  "before_bytes": 1263569,
+  "actions": [
+    {
+      "action": "sweep_junk",
+      "count": 1,
+      "bytes": 74394,
+      "sample": [
+        {
+          "path": "__pycache__",
+          "bytes": 74394
+        }
+      ]
+    }
+  ],
+  "after_bytes": 1263569,
+  "ok": true,
+  "files": [
+    {
+      "name": "history.json",
+      "bytes": 833799
+    },
+    {
+      "name": "latest.json",
+      "bytes": 142058
+    },
+    {
+      "name": "index.html",
+      "bytes": 141738
+    },
+    {
+      "name": "seed.json",
+      "bytes": 95375
+    },
+    {
+      "name": "registry.json",
+      "bytes": 23500
+    },
+    {
+      "name": "ranking.csv",
+      "bytes": 17834
+    },
+    {
+      "name": "source_status.json",
+      "bytes": 5412
+    },
+    {
+      "name": "llms.txt",
+      "bytes": 3725
+    },
+    {
+      "name": "meta.json",
+      "bytes": 128
+    },
+    {
+      "name": ".nojekyll",
+      "bytes": 0
+    }
+  ]
+}
